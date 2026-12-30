@@ -3,7 +3,7 @@ export const SITE = {
   tagline: "rohim.dev",
   username: "@rohimdev",
   description:
-    "Full-stack engineer helping startups and teams build scalable, secure, and production-ready web applications.",
+    "Full-stack engineer building production web applications for startups.",
   year: 2026,
   siteUrl: "https://rohimdev.com",
 } as const;

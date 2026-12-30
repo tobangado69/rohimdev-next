@@ -1,8 +1,5 @@
-import { AppWindow, Monitor, Palette } from "lucide-react";
-
 const SERVICES = [
   {
-    icon: <AppWindow className="text-neutral-900 shrink-0 w-5 h-5" />,
     title: "Product Design",
     items: [
       "Web Apps",
@@ -12,7 +9,6 @@ const SERVICES = [
     ],
   },
   {
-    icon: <Monitor className="text-neutral-900 shrink-0 w-5 h-5" />,
     title: "Web Design",
     items: [
       "Landing Pages",
@@ -22,7 +18,6 @@ const SERVICES = [
     ],
   },
   {
-    icon: <Palette className="text-neutral-900 shrink-0 w-5 h-5" />,
     title: "Brand Identity",
     items: ["Brand Guidelines", "Brand Assets", "Logos & Marks", "Pitch Decks"],
   },
@@ -36,28 +31,23 @@ export function ServicesOverview() {
           <h2 className="lg:text-4xl text-3xl font-medium text-neutral-900 tracking-tight">
             What I do
           </h2>
-          <p className="text-[17px] leading-relaxed font-normal text-neutral-500">
-            Building scalable, secure, and maintainable full-stack systems.
+          <p className="text-[17px] leading-relaxed font-normal text-neutral-600">
+            Full-stack systems, from the first screen to the database.
           </p>
         </div>
 
         <div className="lg:col-span-8">
           <div className="grid sm:grid-cols-3 gap-4">
-            {SERVICES.map(({ icon, title, items }) => (
-              <div key={title} className="space-y-2">
-                <div className="bg-white border border-neutral-200/60 p-4 rounded-2xl flex items-center gap-3">
-                  {icon}
-                  <span className="text-base font-medium text-neutral-900">
-                    {title}
-                  </span>
-                </div>
-                <div className="bg-white border border-neutral-200/60 p-6 rounded-2xl h-full">
-                  <ul className="space-y-3 text-[15px] text-neutral-500">
-                    {items.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
+            {SERVICES.map(({ title, items }) => (
+              <div key={title} className="border-t border-neutral-200 pt-4">
+                <h3 className="text-base font-medium text-neutral-900 mb-3">
+                  {title}
+                </h3>
+                <ul className="space-y-3 text-[15px] text-neutral-600">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>

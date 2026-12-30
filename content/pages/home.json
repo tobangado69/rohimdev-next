@@ -14,7 +14,7 @@
       { "label": "Minimax Ambassador", "href": "https://minimax.ai", "variant": "red", "external": true },
       { "label": "Trae Ambassador", "href": "https://trae.ai", "variant": "green", "external": true }
     ],
-    "trustText": "Trusted by startups, founders, and engineering teams."
+    "trustText": "Some of the names I have worked with:"
   },
   "logos": [
     { "name": "React", "size": 48 },

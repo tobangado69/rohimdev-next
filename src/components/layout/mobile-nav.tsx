@@ -41,7 +41,7 @@ export function MobileNav({ currentPath = "/" }: MobileNavProps) {
             className={`text-lg ${
               currentPath === link.href
                 ? "text-neutral-900 font-medium"
-                : "text-neutral-500 hover:text-neutral-900"
+                : "text-neutral-600 hover:text-neutral-900"
             }`}
           >
             {link.label}

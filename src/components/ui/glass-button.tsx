@@ -38,7 +38,6 @@ export function GlassButton({
   const content = (
     <>
       <span className={textClass}>{children}</span>
-      <div className="button-shine" />
     </>
   );
 

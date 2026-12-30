@@ -40,15 +40,15 @@ export function Footer() {
                   <span className="text-sm font-semibold text-neutral-900 tracking-tight">
                     {SITE.name}
                   </span>
-                  <span className="text-[11px] uppercase text-neutral-400 tracking-[0.16em]">
+                  <span className="text-[11px] uppercase text-neutral-600 tracking-[0.16em]">
                     {SITE.tagline}
                   </span>
                 </div>
               </div>
-              <p className="text-sm text-neutral-500 max-w-sm">
+              <p className="text-sm text-neutral-600 max-w-sm">
                 {SITE.description}
               </p>
-              <div className="flex items-center gap-3 text-neutral-500">
+              <div className="flex items-center gap-3 text-neutral-600">
                 <a
                   href={PROFILE.social.x}
                   target="_blank"
@@ -89,7 +89,7 @@ export function Footer() {
             {/* Links */}
             <div className="flex-1 grid grid-cols-2 md:grid-cols-3 gap-8 text-sm">
               <div className="space-y-3">
-                <h3 className="uppercase text-xs font-medium text-neutral-400 tracking-[0.16em]">
+                <h3 className="uppercase text-xs font-medium text-neutral-600 tracking-[0.16em]">
                   Service
                 </h3>
                 <ul className="space-y-2 text-neutral-600">
@@ -128,7 +128,7 @@ export function Footer() {
                 </ul>
               </div>
               <div className="space-y-3">
-                <h3 className="uppercase text-xs font-medium text-neutral-400 tracking-[0.16em]">
+                <h3 className="uppercase text-xs font-medium text-neutral-600 tracking-[0.16em]">
                   Projects
                 </h3>
                 <ul className="space-y-2 text-neutral-600">
@@ -151,7 +151,7 @@ export function Footer() {
                 </ul>
               </div>
               <div className="space-y-3">
-                <h3 className="uppercase text-xs font-medium text-neutral-400 tracking-[0.16em]">
+                <h3 className="uppercase text-xs font-medium text-neutral-600 tracking-[0.16em]">
                   Connect
                 </h3>
                 <ul className="space-y-2 text-neutral-600">
@@ -192,7 +192,7 @@ export function Footer() {
 
           {/* Bottom row */}
           <div className="mt-10 border-t border-neutral-100 pt-6 flex flex-col gap-4">
-            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-sm text-neutral-400">
+            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-sm text-neutral-600">
               <p>
                 © {SITE.year} {SITE.name}
               </p>

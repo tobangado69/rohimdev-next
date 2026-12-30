@@ -19,9 +19,9 @@ export function PricingPreview() {
           <h2 className="lg:text-4xl text-3xl font-medium text-neutral-900 tracking-tight">
             Engineering support for startups shipping real products.
           </h2>
-          <p className="text-[17px] leading-relaxed font-normal text-neutral-500">
-            Full-stack development, system design, and long-term technical
-            ownership. Built for speed, scalability, and production reliability.
+          <p className="text-[17px] leading-relaxed font-normal text-neutral-600">
+            A monthly arrangement: I build features and keep them running in
+            production.
           </p>
         </div>
         <div className="lg:col-span-8">
@@ -36,7 +36,7 @@ export function PricingPreview() {
                   Most Chosen
                 </span>
               </div>
-              <p className="text-[15px] text-neutral-500 mb-8">
+              <p className="text-[15px] text-neutral-600 mb-8">
                 Ideal for startups and teams needing continuous engineering
                 support.
               </p>
@@ -65,11 +65,11 @@ export function PricingPreview() {
             <div className="bg-white border border-neutral-200/60 rounded-3xl p-4">
               <ul className="space-y-4">
                 <li className="flex items-start gap-3 text-[15px] text-neutral-600">
-                  <CalendarCheck className="text-neutral-400 shrink-0 w-5 h-5" />
+                  <CalendarCheck className="text-neutral-600 shrink-0 w-5 h-5" />
                   <span>
                     Priority task handling & predictable delivery{" "}
                     <span
-                      className="text-neutral-400 ml-1 cursor-help"
+                      className="text-neutral-600 ml-1 cursor-help"
                       title="Info"
                     >
                       ⓘ
@@ -77,22 +77,22 @@ export function PricingPreview() {
                   </span>
                 </li>
                 <li className="flex items-start gap-3 text-[15px] text-neutral-600">
-                  <Layers className="text-neutral-400 shrink-0 w-5 h-5" />
+                  <Layers className="text-neutral-600 shrink-0 w-5 h-5" />
                   <span>
                     <span className="border-b border-neutral-300">
                       Full-stack development:
                     </span>{" "}
-                    Frontend, backend, and system design
+                    Frontend and backend, including system design
                   </span>
                 </li>
                 <li className="flex items-start gap-3 text-[15px] text-neutral-600">
-                  <Award className="text-neutral-400 shrink-0 w-5 h-5" />
+                  <Award className="text-neutral-600 shrink-0 w-5 h-5" />
                   <span>
-                    Weekly milestones, clean code, and production-ready output
+                    A deployable build at each weekly milestone
                   </span>
                 </li>
                 <li className="flex items-start gap-3 text-[15px] text-neutral-600">
-                  <MessageSquare className="text-neutral-400 shrink-0 w-5 h-5" />
+                  <MessageSquare className="text-neutral-600 shrink-0 w-5 h-5" />
                   <span>Direct 1:1 communication via Slack & Telegram</span>
                 </li>
               </ul>
@@ -107,9 +107,8 @@ export function PricingPreview() {
                 <h4 className="text-base font-medium text-neutral-900 mb-2">
                   Flexible engagement
                 </h4>
-                <p className="text-[14px] leading-relaxed text-neutral-500">
-                  Scale, pause, or stop the collaboration anytime based on your
-                  roadmap and priorities.
+                <p className="text-[14px] leading-relaxed text-neutral-600">
+                  Pause or stop whenever your roadmap changes.
                 </p>
               </div>
               <div className="bg-white border border-neutral-200/60 rounded-3xl p-6">
@@ -119,17 +118,16 @@ export function PricingPreview() {
                 <h4 className="text-base font-medium text-neutral-900 mb-2">
                   Trial collaboration
                 </h4>
-                <p className="text-[14px] leading-relaxed text-neutral-500">
-                  Start with a short trial period to evaluate workflow,
-                  communication, and code quality.
+                <p className="text-[14px] leading-relaxed text-neutral-600">
+                  Start with a short trial and judge the code before you commit.
                 </p>
               </div>
             </div>
 
             {/* Powered by Stripe */}
             <div className="flex justify-center py-2 items-center gap-1.5 opacity-60">
-              <ShieldCheck className="text-neutral-500 w-3.5 h-3.5" />
-              <span className="text-[11px] font-medium text-neutral-500">
+              <ShieldCheck className="text-neutral-600 w-3.5 h-3.5" />
+              <span className="text-[11px] font-medium text-neutral-600">
                 Checkout powered by Stripe
               </span>
             </div>

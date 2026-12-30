@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { SITE } from "@/lib/constants";
 import { getServicesContent } from "@/lib/content";
 import { getPageMetadata } from "@/lib/seo";
@@ -136,7 +135,7 @@ export default function ServicesPage() {
           <div className="lg:col-span-8">
             <div className="grid sm:grid-cols-2 gap-4">
               {WAY_OF_THINKING.map(({ title, desc, icon }) => (
-                <SpotlightCard
+                <div
                   key={title}
                   className="bg-white p-8 rounded-3xl border border-neutral-100 shadow-sm flex flex-col gap-5 hover:border-neutral-200 transition-colors h-full"
                 >
@@ -151,7 +150,7 @@ export default function ServicesPage() {
                       {desc}
                     </p>
                   </div>
-                </SpotlightCard>
+                </div>
               ))}
             </div>
           </div>

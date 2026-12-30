@@ -7,7 +7,7 @@ const METRICS = [
   {
     value: "10+ production projects",
     description:
-      "Web apps, APIs, dashboards, and automation systems shipped to real users.",
+      "Including web apps and APIs that real users run.",
   },
   {
     value: "End-to-end ownership",
@@ -17,7 +17,7 @@ const METRICS = [
   {
     value: "Long-term collaborations",
     description:
-      "Because reliability, clean code, and communication build trust.",
+      "I stay on after launch to fix and extend what I built.",
   },
 ];
 
@@ -33,7 +33,7 @@ export function Metrics() {
             <div className="text-2xl font-medium text-neutral-900 tracking-tight mb-2">
               {value}
             </div>
-            <p className="text-[15px] text-neutral-500 leading-relaxed">
+            <p className="text-[15px] text-neutral-600 leading-relaxed">
               {description}
             </p>
           </div>

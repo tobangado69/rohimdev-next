@@ -6,7 +6,7 @@ import Link from "next/link";
 const FAQ_ITEMS = [
   {
     q: "How does the collaboration model work?",
-    a: "We start by aligning on goals, scope, and technical requirements. Work is organized in weekly milestones, with clear deliverables and continuous feedback.",
+    a: "We agree on the goal and scope first. Work then runs in weekly milestones, and you give feedback on each one.",
   },
   {
     q: "What is the typical turnaround time?",
@@ -14,11 +14,11 @@ const FAQ_ITEMS = [
   },
   {
     q: "Do you handle both frontend and backend development?",
-    a: "Yes. I handle end-to-end full-stack development — frontend, backend, APIs, databases, and deployment — with a focus on scalability and maintainability.",
+    a: "Yes. I build the frontend and the backend, design the database, and deploy it.",
   },
   {
     q: "How do we communicate and track progress?",
-    a: "Slack for daily communication, GitHub for code collaboration, and regular async updates. Weekly sync calls are available when needed.",
+    a: "Daily messages go through Slack and code review happens on GitHub. We can add a weekly call.",
   },
 ];
 
@@ -32,9 +32,8 @@ export function FAQ() {
           <h2 className="text-3xl lg:text-4xl font-medium tracking-tight text-neutral-900">
             Frequently Asked Questions
           </h2>
-          <p className="text-[17px] text-neutral-500 leading-relaxed font-normal">
-            Common questions about collaboration, workflow, and engagement
-            model. Can&apos;t find what you&apos;re looking for? Feel free to{" "}
+          <p className="text-[17px] text-neutral-600 leading-relaxed font-normal">
+            How an engagement runs, week to week. Can&apos;t find what you&apos;re looking for? Feel free to{" "}
             <Link
               href="/contact"
               className="underline underline-offset-4 text-neutral-900 hover:text-neutral-600 transition-colors"
@@ -66,7 +65,7 @@ export function FAQ() {
                     strokeWidth="1.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className={`text-neutral-400 transition-transform duration-300 shrink-0 ${
+                    className={`text-neutral-600 transition-transform duration-300 shrink-0 ${
                       openIndex === i ? "rotate-180" : ""
                     }`}
                   >
@@ -78,7 +77,7 @@ export function FAQ() {
                     openIndex === i ? "max-h-96" : "max-h-0"
                   }`}
                 >
-                  <p className="mt-4 text-neutral-500 text-[15px] leading-relaxed">
+                  <p className="mt-4 text-neutral-600 text-[15px] leading-relaxed">
                     {item.a}
                   </p>
                 </div>

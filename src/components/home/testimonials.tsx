@@ -31,7 +31,7 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "From brief to published content in minutes — completely game-changing for our workflow.",
+      "From brief to published content in minutes, completely game-changing for our workflow.",
     name: "Alex Morgan",
     role: "Creative Director, Apex Studios",
     image:
@@ -70,20 +70,18 @@ export function Testimonials() {
   };
 
   return (
-    <section className="sm:p-8 bg-white w-full max-w-7xl z-10 border border-neutral-200/70 rounded-3xl mt-24 mr-auto mb-24 ml-auto p-6 relative shadow-2xl">
+    <section className="w-full max-w-7xl z-10 mt-24 mr-auto mb-24 ml-auto relative">
       <div className="flex flex-col pr-0 pl-0 gap-6">
-        <h2 className="text-[44px] leading-[0.9] sm:text-6xl lg:text-7xl xl:text-5xl text-black tracking-tighter text-left">
+        <h2 className="text-[44px] leading-[0.9] sm:text-6xl lg:text-7xl xl:text-5xl text-black tracking-tight text-left">
           Testimonials.
         </h2>
-        <p className="sm:text-base text-sm text-zinc-400 tracking-tight mt-1">
+        <p className="sm:text-base text-sm text-zinc-600 tracking-tight mt-1">
           Real stories, real success. Our customers have experienced firsthand
           the impact of our solutions.
         </p>
       </div>
 
       <div className="relative overflow-hidden h-[420px] rounded-3xl mt-6">
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-white to-transparent z-10" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-white to-transparent z-10" />
 
         <div
           ref={railRef}
@@ -92,11 +90,11 @@ export function Testimonials() {
           {TESTIMONIALS.map((t, i) => (
             <article
               key={t.name}
-              className={`min-w-[420px] sm:min-w-[520px] max-w-[640px] bg-white border border-neutral-200/70 rounded-[24px] p-8 text-neutral-900 hover:-translate-y-1 transition-transform backdrop-blur-sm snap-center shadow-2xl ${
+              className={`min-w-[420px] sm:min-w-[520px] max-w-[640px] bg-white border border-neutral-200/70 rounded-[24px] p-8 text-neutral-900 hover:-translate-y-1 transition-transform snap-center shadow-2xl ${
                 i % 2 === 0 ? "-rotate-2" : "rotate-1"
               }`}
             >
-              <p className="text-lg sm:text-xl md:text-2xl text-neutral-900 tracking-tighter">
+              <p className="text-lg sm:text-xl md:text-2xl text-neutral-900 tracking-tight">
                 &quot;{t.quote}&quot;
               </p>
               <div className="mt-8 flex items-center gap-3">
@@ -109,7 +107,7 @@ export function Testimonials() {
                 />
                 <div>
                   <div className="text-sm tracking-tight">{t.name}</div>
-                  <div className="text-xs text-neutral-500 tracking-tight">
+                  <div className="text-xs text-neutral-600 tracking-tight">
                     {t.role}
                   </div>
                 </div>

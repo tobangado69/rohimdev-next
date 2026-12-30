@@ -1,40 +1,4 @@
 import Link from "next/link";
-import { Route, Gauge, Layers, Award } from "lucide-react";
-
-const FEATURE_ICONS = [
-  {
-    svg: (
-      <div className="w-10 h-10 bg-neutral-100 border border-neutral-200 rounded-xl flex items-center justify-center text-neutral-900 shadow-sm transition-transform hover:scale-105">
-        <Route className="w-5 h-5" />
-      </div>
-    ),
-    text: "Your learning path adapts based on progress and skill assessments.",
-  },
-  {
-    svg: (
-      <div className="w-10 h-10 bg-neutral-100 border border-neutral-200 rounded-xl flex items-center justify-center text-neutral-900 shadow-sm transition-transform hover:scale-105">
-        <Gauge className="w-5 h-5" />
-      </div>
-    ),
-    text: "The system knows when to push or hold back — based on mastery zones.",
-  },
-  {
-    svg: (
-      <div className="w-10 h-10 bg-neutral-100 border border-neutral-200 rounded-xl flex items-center justify-center text-neutral-900 shadow-sm transition-transform hover:scale-105">
-        <Layers className="w-5 h-5" />
-      </div>
-    ),
-    text: "No more switching platforms. Theory, practice, and labs unified.",
-  },
-  {
-    svg: (
-      <div className="w-10 h-10 bg-neutral-100 border border-neutral-200 rounded-xl flex items-center justify-center text-neutral-900 shadow-sm transition-transform hover:scale-105">
-        <Award className="w-5 h-5" />
-      </div>
-    ),
-    text: "Portfolio, skills, and credentials tracked. Always know your value.",
-  },
-];
 
 const CASE_STUDY_IMAGE =
   "https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/a5387a0b-52c6-40c2-b3be-ef86329b19cc_1600w.webp";
@@ -42,24 +6,7 @@ const CASE_STUDY_IMAGE =
 export function FeaturesGrid() {
   return (
     <div className="flex flex-col z-10 w-full mt-20 mr-auto mb-20 ml-auto relative">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:gap-12 mb-4 gap-x-4 gap-y-4">
-        {FEATURE_ICONS.map(({ svg, text }) => (
-          <div key={text} className="flex flex-col gap-4">
-            <div>{svg}</div>
-            <p className="leading-relaxed text-base text-neutral-900">{text}</p>
-          </div>
-        ))}
-      </div>
-
       <div className="overflow-hidden min-h-[500px] lg:min-h-[600px] shadow-zinc-900/30 bg-zinc-900 rounded-4xl relative shadow-2xl">
-        <div
-          className="absolute inset-0 opacity-10"
-          style={{
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px)",
-            backgroundSize: "40px 40px",
-          }}
-        />
         <div className="grid grid-cols-1 min-h-[500px] h-full relative gap-y-3 lg:min-h-[600px]">
           <div className="flex flex-col md:p-12 lg:p-16 bg-center bg-cover pt-8 pr-8 pb-8 pl-8 saturate-50 justify-center relative">
             <div

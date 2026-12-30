@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { AdaptiveProjectImage } from "@/components/ui/adaptive-project-image";
 import type { ProjectContent } from "@/types/content";
@@ -64,17 +63,17 @@ export function FeaturedWork({ projects }: FeaturedWorkProps) {
           else if (offset === cards.length - 1) pos = "prev";
 
           return (
-            <SpotlightCard
+            <div
               key={card.slug}
-              className={`carousel-card lg:w-3/4 glass-panel cursor-pointer w-full h-full rounded-3xl p-2 ${pos}`}
+              className={`carousel-card lg:w-3/4 bg-white border border-neutral-200 cursor-pointer w-full h-full rounded-3xl p-2 ${pos}`}
             >
               <div className="w-full h-full bg-neutral-50 rounded-2xl overflow-hidden relative group">
                 <div className="absolute top-6 left-6 right-6 flex justify-between items-center z-20">
-                  <span className="bg-white/80 backdrop-blur px-3 py-1 rounded-full text-xs font-medium border border-black/5">
+                  <span className="bg-white px-3 py-1 rounded-full text-xs font-medium border border-black/5">
                     {card.title}
                   </span>
                 </div>
-                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-neutral-100 to-neutral-200 p-6">
+                <div className="flex h-full w-full items-center justify-center bg-neutral-100 p-6">
                   {card.image ? (
                     <AdaptiveProjectImage
                       src={card.image}
@@ -86,7 +85,7 @@ export function FeaturedWork({ projects }: FeaturedWorkProps) {
                   ) : null}
                 </div>
               </div>
-            </SpotlightCard>
+            </div>
           );
         })}
       </div>

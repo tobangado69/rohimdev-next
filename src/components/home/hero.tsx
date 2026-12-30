@@ -23,7 +23,7 @@ export function Hero({ hero }: HeroProps) {
         <h1 className="leading-[0.95] lg:text-7xl xl:text-7xl text-5xl font-medium text-neutral-900 tracking-tight">
           {hero.heading}
         </h1>
-        <p className="leading-snug lg:text-base text-xl font-normal text-neutral-500">
+        <p className="leading-snug lg:text-base text-xl font-normal text-neutral-600">
           {hero.description}
         </p>
         <div className="flex flex-wrap gap-3">
@@ -43,7 +43,7 @@ export function Hero({ hero }: HeroProps) {
           className="animate-fade-up w-full my-6 space-y-2"
           style={{ animationDelay: "0.6s" }}
         >
-          <p className="text-base text-neutral-500">{hero.trustText}</p>
+          <p className="text-base text-neutral-600">{hero.trustText}</p>
           <LogoMarquee />
         </section>
       </div>
@@ -64,7 +64,7 @@ export function Hero({ hero }: HeroProps) {
 
           <div className="absolute inset-0 p-4 sm:p-6 flex flex-col justify-between z-10">
             <div className="flex justify-between items-start">
-              <div className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-medium flex items-center gap-1 sm:gap-2 text-white bg-black/40 backdrop-blur-md border border-white/10">
+              <div className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-medium flex items-center gap-1 sm:gap-2 text-white bg-neutral-900 border border-white/10">
                 <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></div>
                 <span className="hidden sm:inline">REC</span>
               </div>
@@ -75,7 +75,7 @@ export function Hero({ hero }: HeroProps) {
               <div className="absolute top-0 right-0 w-2 h-2 sm:w-3 sm:h-3 border-t-2 border-r-2 border-white -mt-0.5 -mr-0.5"></div>
               <div className="absolute bottom-0 left-0 w-2 h-2 sm:w-3 sm:h-3 border-b-2 border-l-2 border-white -mb-0.5 -ml-0.5"></div>
               <div className="absolute bottom-0 right-0 w-2 h-2 sm:w-3 sm:h-3 border-b-2 border-r-2 border-white -mb-0.5 -mr-0.5"></div>
-              <div className="bg-black/60 backdrop-blur-md px-1 sm:px-2 py-0.5 sm:py-1 rounded text-[8px] sm:text-[10px] text-white uppercase tracking-widest">
+              <div className="bg-neutral-900 px-1 sm:px-2 py-0.5 sm:py-1 rounded text-[8px] sm:text-[10px] text-white uppercase tracking-widest">
                 Tracking
               </div>
             </div>

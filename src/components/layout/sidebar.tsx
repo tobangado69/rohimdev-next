@@ -11,15 +11,15 @@ import { MobileNav } from "@/components/layout/mobile-nav";
 export function Sidebar() {
   const currentPath = usePathname() ?? "/";
   return (
-    <aside className="lg:w-64 lg:fixed lg:h-screen flex flex-col z-50 glass-panel lg:bg-transparent lg:backdrop-blur-none lg:border-none lg:border-r w-full border-neutral-200/50 border-b pt-8 pr-8 pb-8 pl-8 justify-between">
+    <aside className="lg:w-64 lg:fixed lg:h-screen flex flex-col z-50 bg-white lg:bg-transparent lg:border-none w-full border-neutral-200/50 border-b pt-8 pr-8 pb-8 pl-8 justify-between">
       <div>
         <div className="flex items-center justify-between mb-0 lg:mb-12 animate-clip-in" style={{ animationDelay: "0.1s" }}>
           <Link
             href="/"
-            className="block text-3xl tracking-tighter font-medium group"
+            className="block text-3xl tracking-tight font-medium group"
           >
             {SITE.tagline.split(".")[0]}
-            <span className="text-neutral-400 group-hover:text-neutral-900 transition-colors">
+            <span className="text-neutral-600 group-hover:text-neutral-900 transition-colors">
               .{SITE.tagline.split(".")[1]}
             </span>
           </Link>
@@ -34,7 +34,7 @@ export function Sidebar() {
               className={`block text-lg hover:translate-x-1 transition-all ${
                 currentPath === link.href
                   ? "text-neutral-900 font-medium"
-                  : "text-neutral-500 hover:text-neutral-900"
+                  : "text-neutral-600 hover:text-neutral-900"
               }`}
             >
               {link.label}
@@ -77,10 +77,10 @@ export function Sidebar() {
           />
           <div className="text-sm leading-tight">
             <p className="font-medium text-neutral-900">{SITE.tagline}</p>
-            <p className="text-neutral-500">{SITE.username}</p>
+            <p className="text-neutral-600">{SITE.username}</p>
           </div>
         </div>
-        <p className="text-xs text-neutral-400">
+        <p className="text-xs text-neutral-600">
           Built by {PROFILE.name}
         </p>
       </div>
